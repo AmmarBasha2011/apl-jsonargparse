@@ -1,0 +1,20 @@
+{
+  "name": "jsonargparse",
+  "package": "jsonargparse",
+  "version": "1.0.0",
+  "title": "مكتبة jsonargparse — مكتبة jsonargparse للغة APL للغة APL",
+  "description": "مكتبة jsonargparse للغة APL. كلمات عربية للغة APL تلف حزمة jsonargparse.",
+  "entry": "jsonargparse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonargparse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonargparse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonargparse"
+}

@@ -3,7 +3,7 @@
  "package": "jsonargparse",
  "version": "1.0.0",
  "title": "مكتبة jsonargparse للغة APL",
- "description": "مكتبة jsonargparse للغة APL. كلمات عربية للغة APL تلف حزمة jsonargparse.",
+ "description": "بناء واجهات أوامر من تلميحات الأنواع بأسماء عربية: الأنواع المخصّصة وقيمها.",
  "entry": "jsonargparse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",

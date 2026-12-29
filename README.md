@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة jsonargparse للغة APL
 
 مكتبة jsonargparse للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jsonargparse`.
